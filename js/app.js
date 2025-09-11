@@ -8,18 +8,17 @@ const members = [
       "images/leo3.jpeg" 
     ], 
     detailImg: "images/leo-pro1.jpeg", 
-    bio: "립우가 생각한 립우의 이미지는 차갑게 생긴 바보." 
+    bio: "리오가 생각한 리오의 이미지는 이 곳에서는 약간 개그(?) 담당." 
   },
   { 
     id: 2, 
     name: "LEE LEO'S", 
     profileImgs: [
-      "images/liyu44.jpg", 
-      "images/liyu45.jpg", 
-      "images/liyu46.jpg"
+      "images/leo4.jpeg", 
+      "images/leo5.jpeg" 
     ], 
-    detailImg: "images/liyu-pro2.jpg", 
-    bio: "립우가 연습하며 생긴 습관은 정신 나가며 몸 움직이기." 
+    detailImg: "images/leo-pro2.jpeg", 
+    bio: "리오가 연습하며 생긴 습관은 아직은 특별한 습관이나 루틴은 없는 것 같습니다" 
   },
   { 
     id: 3, 
@@ -43,7 +42,7 @@ const members = [
   },
   { 
     id: 5, 
-    name: "최립우", 
+    name: "이리오", 
     profileImgs: [
       "images/liyu35.jpg", 
       "images/liyu34.jpg"
@@ -53,13 +52,13 @@ const members = [
   },
   { 
     id: 6, 
-    name: "CHUEI LI YU", 
+    name: "LEE LEO", 
     profileImgs: [
       "images/liyu22.jpg", 
       "images/liyu23.jpg",
       "images/liyu24.jpg"
     ], 
-    detailImg: "images/liyu-pro6.jpg", 
+    detailImg: "images/leo-pro6.jpeg", 
     bio: "과거 지원서 쓰던 립우에게 한마디 잘 될거니까 그냥 하자!" 
   },
   { 

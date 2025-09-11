@@ -72,13 +72,13 @@ const members = [
   },
   { 
     id: 8, 
-    name: "#미대오빠", 
+    name: "#디저트냠냠", 
     profileImgs: [
-      "images/liyu31.jpg", 
-      "images/liyu30.jpg"
+      "images/leo16.jpeg", 
+      "images/leo17.jpeg"
     ], 
-    detailImg: "images/liyu-pro8.jpg", 
-    bio: "미래 파이널을 앞둔 립우에게 한마디 이번에도 잘 할 수 있어!" 
+    detailImg: "images/leo-pro8.jpeg", 
+    bio: "미래 파이널을 앞둔 리오에게 한마디 지금까지 해온 노력들 잊지말고 응원해주시는 분들을 위해서 파이팅 넘치는 모습 보여드리자" 
   },
   { 
     id: 9, 

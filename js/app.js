@@ -62,13 +62,13 @@ const members = [
   },
   { 
     id: 7, 
-    name: "#순간콜렉터", 
+    name: "#료양이🐾", 
     profileImgs: [
-      "images/liyu17.jpg", 
-      "images/liyu18.jpg"
+      "images/leo14.jpeg", 
+      "images/leo15.jpeg"
     ], 
-    detailImg: "images/liyu-pro7.jpg", 
-    bio: "지금 립우에게 힘이 되는 한마디는 잘 하고 있어 걱정마!" 
+    detailImg: "images/leo-pro7.jpeg", 
+    bio: "지금 리오에게 힘이 되는 한마디는 지금은 힘들어도 나중에는 꼭 웃으며 지낼거야! 끝까지 힘내자!" 
   },
   { 
     id: 8, 

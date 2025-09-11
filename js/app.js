@@ -32,7 +32,7 @@ const members = [
   },
   { 
     id: 4, 
-    name: "崔立于", 
+    name: "LEE", 
     profileImgs: [
       "images/leo8.jpeg", 
       "images/leo9.jpeg"
@@ -52,7 +52,7 @@ const members = [
   },
   { 
     id: 6, 
-    name: "LEE LEO", 
+    name: "LEO", 
     profileImgs: [
       "images/leo12.jpeg", 
       "images/leo13.jpeg" 

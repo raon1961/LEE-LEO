@@ -3,16 +3,16 @@ const members = [
     id: 1, 
     name: "WE WANT", 
     profileImgs: [
-      "images/liyu8.jpg", 
-      "images/liyu9.jpg", 
-      "images/liyu7.jpg"
+      "images/leo1.jpeg", 
+      "images/leo2.jpeg", 
+      "images/leo3.jpeg" 
     ], 
-    detailImg: "images/liyu-pro1.jpg", 
+    detailImg: "images/leo-pro1.jpeg", 
     bio: "립우가 생각한 립우의 이미지는 차갑게 생긴 바보." 
   },
   { 
     id: 2, 
-    name: "CHUEI LI YU'S", 
+    name: "LEE LEO'S", 
     profileImgs: [
       "images/liyu44.jpg", 
       "images/liyu45.jpg", 

@@ -24,21 +24,21 @@ const members = [
     id: 3, 
     name: "DEBUT", 
     profileImgs: [
-      "images/liyu40.jpg", 
-      "images/liyu39.jpg"
+      "images/leo6.jpeg", 
+      "images/leo7.jpeg"
     ], 
-    detailImg: "images/liyu-pro3.jpg", 
-    bio: "립우가 도전하고 싶은 무대 컨셉은 뭐든지!" 
+    detailImg: "images/leo-pro3.jpeg", 
+    bio: "리오가 도전하고 싶은 무대 컨셉은 개성이 드러나는 센 컨셉 도전 해보고 싶습니다!" 
   },
   { 
     id: 4, 
     name: "崔立于", 
     profileImgs: [
-      "images/liyu32.jpg", 
-      "images/liyu33.jpg"
+      "images/leo8.jpeg", 
+      "images/leo9.jpeg"
     ], 
-    detailImg: "images/liyu-pro4.jpg", 
-    bio: "립우의 최대 강점은 얼굴!" 
+    detailImg: "images/leo-pro4.jpeg", 
+    bio: "리오의 최대 강점은 음색..?!" 
   },
   { 
     id: 5, 

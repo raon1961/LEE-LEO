@@ -44,22 +44,21 @@ const members = [
     id: 5, 
     name: "이리오", 
     profileImgs: [
-      "images/liyu35.jpg", 
-      "images/liyu34.jpg"
+      "images/leo10.jpeg", 
+      "images/leo11.jpeg"
     ], 
-    detailImg: "images/liyu-pro5.jpg", 
-    bio: "BOYS II PLANET에서 슈퍼스타가 될 첫 STEP을 내딛겠습니다!" 
+    detailImg: "images/leo-pro5.jpeg", 
+    bio: "데뷔하겠습니다!!" 
   },
   { 
     id: 6, 
     name: "LEE LEO", 
     profileImgs: [
-      "images/liyu22.jpg", 
-      "images/liyu23.jpg",
-      "images/liyu24.jpg"
+      "images/leo12.jpeg", 
+      "images/leo13.jpeg" 
     ], 
     detailImg: "images/leo-pro6.jpeg", 
-    bio: "과거 지원서 쓰던 립우에게 한마디 잘 될거니까 그냥 하자!" 
+    bio: "과거 지원서 쓰던 리오에게 한마디 이 곳에 오길 너무 잘한 것 같다!" 
   },
   { 
     id: 7, 
@@ -176,7 +175,7 @@ function App() {
     React.createElement("h1", {
       className: "text-2xl sm:text-3xl font-bold mb-6 fixed top-4 left-4 z-50",
       style: { fontFamily: "Sequel100Black, sans-serif" }
-    }, "CHUEI LI YU"),
+    }, "LEE LEO"),
 
     // 카드 그리드
     React.createElement(

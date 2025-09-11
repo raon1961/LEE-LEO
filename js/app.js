@@ -82,13 +82,13 @@ const members = [
   },
   { 
     id: 9, 
-    name: "#버니립우", 
+    name: "#무대를 찢으리오!", 
     profileImgs: [
-      "images/liyu16.jpg", 
-      "images/liyu15.jpg"
+      "images/leo18.jpeg", 
+      "images/leo19.jpeg"
     ], 
-    detailImg: "images/liyu-pro9.jpg", 
-    bio: "베스트 초이스 리부초이 놓치지 마세요!" 
+    detailImg: "images/leo-pro9.jpeg", 
+    bio: "언제나 진정성 있는 모습을 보여드리는 사람이고 싶습니다." 
   }
 ];
 
